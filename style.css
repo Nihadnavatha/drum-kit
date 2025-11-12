@@ -1,0 +1,40 @@
+body {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 3rem;
+}
+
+.drum-kit {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 20px;
+}
+
+.drum {
+  cursor: pointer;
+  transition: transform 0.1s;
+  text-align: center;
+}
+
+.drum img {
+  width: 100px;
+  height: 100px;
+}
+
+.drum p {
+  margin-top: 5px;
+  font-size: 1.2rem;
+}
+
+.drum:active {
+  transform: scale(0.9);
+  filter: brightness(1.2);
+}
